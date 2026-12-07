@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mobstar">
+  <rect width="64" height="64" rx="14" fill="#1F8A5B"/>
+  <path fill="#ffffff" d="M12 48V16h11l9 14 9-14h11v32h-9V30L32 46 21 30v18z"/>
+  <rect x="18" y="52" width="28" height="5" rx="2.5" fill="#F2B630"/>
+</svg>

@@ -1,0 +1,9 @@
+node_modules
+dist
+public/icons/*.png
+public/apple-touch-icon.png
+.DS_Store
+*.local
+.vite
+coverage
+*.tsbuildinfo
